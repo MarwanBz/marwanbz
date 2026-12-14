@@ -1,19 +1,19 @@
 <h1 align="center">Marwan Baz</h1>
 
 <p align="center">
-  Frontend developer. I build web apps with React and Next.js.
+  Software engineer and techie. I build web apps with React and Next.js.
   <br />
   <a href="https://marwan.bazstudio.dev">marwan.bazstudio.dev</a>
 </p>
 
 ---
 
-I'm a web dev and techie who loves working with computers and software. I build web apps with React and Next.js, currently at Wahadat, before that Haraka. When I'm not coding I'm probably trying some OS or software just for the fun of it, and from time to time I do some OSS: issues, enhancements, PRs.
+I'm a software engineer and techie who loves working with computers and software. I build web apps with React and Next.js, currently at Wahadat, before that Haraka. When I'm not coding I'm probably trying some OS or software just for the fun of it, and from time to time I do some OSS: issues, enhancements, PRs.
 
 ## Now
 
-- Frontend Developer at **Wahadat** (Apr 2025 – present)
-- Freelance web developer, building sites and web apps for clients (2021 – present)
+- Software Engineer at **Wahadat** (Apr 2025 – present)
+- Freelance software engineer, building sites and web apps for clients (2021 – present)
 - Trying every OS I can get my hands on
 
 ## Selected work
@@ -27,7 +27,7 @@ I'm a web dev and techie who loves working with computers and software. I build 
 
 ## Stack
 
-React · Next.js · TypeScript · JavaScript · Tailwind CSS · SCSS · Node.js · React Native · Expo · NextUI
+TypeScript · JavaScript · React · Next.js · Node.js · Express · PostgreSQL · Prisma · React Native · Expo · Tailwind CSS
 
 ## Elsewhere
 
