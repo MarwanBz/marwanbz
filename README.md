@@ -1,14 +1,14 @@
 <h1 align="center">Marwan Baz</h1>
 
 <p align="center">
-  Software engineer and techie. I build web apps with React and Next.js.
+  Techie. I write programs in TypeScript.
   <br />
   <a href="https://marwan.bazstudio.dev">marwan.bazstudio.dev</a>
 </p>
 
 ---
 
-I'm a software engineer and techie who loves working with computers and software. I build web apps with React and Next.js. When I'm not coding I'm probably trying some OS or software just for the fun of it, and from time to time I do some OSS: issues, enhancements, PRs.
+I'm a techie who writes programs in TypeScript. I build web apps with React and Next.js. When I'm not coding I'm probably trying some OS or software just for the fun of it, and from time to time I do some OSS: issues, enhancements, PRs.
 
 ## Stack
 
