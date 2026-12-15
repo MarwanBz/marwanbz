@@ -1,3 +1,9 @@
+# Marwan Baz
+
+I'm a techie who writes programs in TypeScript. When I'm not coding, I'm probably trying out an OS or some new software just for fun.
+
+[marwan.bazstudio.dev](https://marwan.bazstudio.dev)
+
 ## Stack ⚙️
 
 ```ts
@@ -6,7 +12,7 @@ type Stack = {
   web: 'React' | 'Next.js' | 'Tailwind CSS' | 'Shadcn' | 'NextUI'
   backend: 'Node.js' | 'Express.js' | 'PostgreSQL' | 'Prisma ORM' | 'Supabase'
   mobile: 'React Native' | 'Expo'
-  learning: 'NestJS' | 'Spanish' // 📚 ¡Hola Madrid!
+  learning: 'NestJS' | 'Spanish'
 }
 ```
 
@@ -15,13 +21,13 @@ type Stack = {
 ```ts
 type Oses = 'Windows' | 'Kali' | 'Ubuntu' | 'macOS'
 
-type Tried = Exclude<Oses, 'macOS'> // 🧪 Windows, Kali, Ubuntu
-type Home = Extract<Oses, 'macOS'> // 🏠 the one that stuck
+type Tried = Exclude<Oses, 'macOS'>
+type Home = Extract<Oses, 'macOS'>
 
-type Learning = 'NestJS' | 'Spanish ¡Hola Madrid!' // 📚 never done
+type Learning = 'NestJS' | 'Spanish ¡Hola Madrid!'
 type Status = 'pending' | 'building' | 'launched'
-type Startup = Promise<Status> // 🍳 something is cooking
-type Outcome = Awaited<Startup> // ⏳ still pending
+type Startup = Promise<Status>
+type Outcome = Awaited<Startup>
 
-const brain = 'cooking, learning, figuring out' // 🧠 never idle
+const brain = 'cooking, learning, figuring out'
 ```
