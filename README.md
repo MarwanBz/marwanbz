@@ -18,18 +18,5 @@ type Stack = {
 }
 ```
 
-## Me, as types 🧬
 
-```ts
-type Oses = 'Windows' | 'Kali' | 'Ubuntu' | 'macOS'
-
-type Tried = Exclude<Oses, 'macOS'>
-type Home = Extract<Oses, 'macOS'>
-
-type Learning = 'NestJS' | 'Spanish ¡Hola Madrid!'
-type Status = 'pending' | 'building' | 'launched'
-type Startup = Promise<Status>
-type Outcome = Awaited<Startup>
-
-const brain = 'cooking, learning, figuring out'
 ```
