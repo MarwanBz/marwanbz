@@ -1,9 +1,0 @@
-<svg width="144" height="144" viewBox="0 0 144 144" xmlns="http://www.w3.org/2000/svg">
-  <g fill="none" stroke-width="20" transform="rotate(-90 72 72)">
-    <circle cx="72" cy="72" r="58" pathLength="100" stroke="#3178c6" stroke-dasharray="56.556105 100" stroke-dashoffset="0.000000"/>
-    <circle cx="72" cy="72" r="58" pathLength="100" stroke="#663399" stroke-dasharray="20.183332 100" stroke-dashoffset="-56.556105"/>
-    <circle cx="72" cy="72" r="58" pathLength="100" stroke="#f1e05a" stroke-dasharray="10.932511 100" stroke-dashoffset="-76.739437"/>
-    <circle cx="72" cy="72" r="58" pathLength="100" stroke="#e34c26" stroke-dasharray="10.409552 100" stroke-dashoffset="-87.671947"/>
-    <circle cx="72" cy="72" r="58" pathLength="100" stroke="#8b949e" stroke-dasharray="1.918501 100" stroke-dashoffset="-98.081499"/>
-  </g>
-</svg>
