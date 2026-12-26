@@ -20,7 +20,8 @@ type Stack = {
 
 ## Languages 📊
 
-![Top Languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=MarwanBz&layout=compact&langs_count=8)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+  <img src="assets/languages-light.svg" alt="Most used languages" width="350">
+</picture>
 
-
-```
