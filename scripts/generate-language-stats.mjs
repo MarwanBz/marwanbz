@@ -90,7 +90,7 @@ function renderCard(langs, palette) {
         `<text x="37" y="${y}" class="name">${esc(lang.name)}</text>`,
         `<text x="${WIDTH - 25}" y="${y}" class="pct" text-anchor="end">${lang.pct.toFixed(1)}%</text>`,
         `<rect x="25" y="${y + 6}" width="${BAR_WIDTH}" height="6" rx="3" fill="${palette.track}"/>`,
-        `<rect x="25" y="${y + 6}" width="${bar.toFixed(2)}" height="6" rx="3" fill="${color}"/>`,
+        `<rect x="25" y="${y + 6}" width="${bar.toFixed(1)}" height="6" rx="3" fill="${color}"/>`,
       ].join('\n      ')
     })
     .join('\n      ')
