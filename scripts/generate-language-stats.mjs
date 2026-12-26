@@ -57,8 +57,8 @@ async function main() {
   if (other) groups.push(['Other', other])
   const summary = groups.map(([name, size]) => {
     const pct = size / total * 100
-    return `${esc(name)} ${pct < 0.05 ? '&lt;0.1' : pct.toFixed(1)}%`
-  }).join(' · ')
+    return `- ${esc(name)}: ${pct < 0.05 ? '&lt;0.1' : pct.toFixed(1)}%`
+  }).join('\n')
 
   const readme = readFileSync('README.md', 'utf8')
   const marker = /<!-- language-summary:start -->[\s\S]*?<!-- language-summary:end -->/
