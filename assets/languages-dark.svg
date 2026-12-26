@@ -10,22 +10,22 @@
       <text x="37" y="58" class="name">TypeScript</text>
       <text x="325" y="58" class="pct" text-anchor="end">56.6%</text>
       <rect x="25" y="64" width="300" height="6" rx="3" fill="rgba(240,246,252,0.1)"/>
-      <rect x="25" y="64" width="169.76" height="6" rx="3" fill="#3178c6"/>
+      <rect x="25" y="64" width="169.67" height="6" rx="3" fill="#3178c6"/>
       <circle cx="25" cy="82" r="6" fill="#663399"/>
       <text x="37" y="86" class="name">CSS</text>
       <text x="325" y="86" class="pct" text-anchor="end">20.2%</text>
       <rect x="25" y="92" width="300" height="6" rx="3" fill="rgba(240,246,252,0.1)"/>
-      <rect x="25" y="92" width="60.58" height="6" rx="3" fill="#663399"/>
+      <rect x="25" y="92" width="60.55" height="6" rx="3" fill="#663399"/>
       <circle cx="25" cy="110" r="6" fill="#f1e05a"/>
       <text x="37" y="114" class="name">JavaScript</text>
       <text x="325" y="114" class="pct" text-anchor="end">10.9%</text>
       <rect x="25" y="120" width="300" height="6" rx="3" fill="rgba(240,246,252,0.1)"/>
-      <rect x="25" y="120" width="32.65" height="6" rx="3" fill="#f1e05a"/>
+      <rect x="25" y="120" width="32.80" height="6" rx="3" fill="#f1e05a"/>
       <circle cx="25" cy="138" r="6" fill="#e34c26"/>
       <text x="37" y="142" class="name">HTML</text>
       <text x="325" y="142" class="pct" text-anchor="end">10.4%</text>
       <rect x="25" y="148" width="300" height="6" rx="3" fill="rgba(240,246,252,0.1)"/>
-      <rect x="25" y="148" width="31.25" height="6" rx="3" fill="#e34c26"/>
+      <rect x="25" y="148" width="31.23" height="6" rx="3" fill="#e34c26"/>
       <circle cx="25" cy="166" r="6" fill="#41b883"/>
       <text x="37" y="170" class="name">Vue</text>
       <text x="325" y="170" class="pct" text-anchor="end">0.9%</text>
