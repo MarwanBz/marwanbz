@@ -2,7 +2,7 @@ import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 
 const USER = 'MarwanBz';
 const TOP_N = 4;
-const WIDTH = 360;
+const SIZE = 144;
 
 // GitHub Linguist language colors (subset), fallback to gray.
 const COLORS = {
@@ -64,24 +64,24 @@ async function main() {
   const marker = /<!-- language-summary:start -->[\s\S]*?<!-- language-summary:end -->/
   if (!marker.test(readme)) throw new Error('Language summary markers missing from README.md')
   mkdirSync('assets', { recursive: true })
-  writeFileSync('assets/languages.svg', renderBar(groups, total))
+  writeFileSync('assets/languages.svg', renderDonut(groups, total))
   writeFileSync('README.md', readme.replace(marker, () =>
     `<!-- language-summary:start -->\n\n${summary}\n\n<!-- language-summary:end -->`))
 }
 
 const esc = (s) => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')
 
-function renderBar(groups, total) {
+function renderDonut(groups, total) {
+  const center = SIZE / 2
   let bytes = 0
   const segments = groups.map(([name, size]) => {
-    const start = Math.round(bytes / total * WIDTH)
+    const start = bytes / total * 100
     bytes += size
-    const end = Math.round(bytes / total * WIDTH)
-    return `    <rect x="${start}" width="${end - start}" height="8" fill="${COLORS[name] ?? '#8b949e'}"/>`
+    const share = size / total * 100
+    return `    <circle cx="${center}" cy="${center}" r="58" pathLength="100" stroke="${COLORS[name] ?? '#8b949e'}" stroke-dasharray="${share.toFixed(6)} 100" stroke-dashoffset="${(-start).toFixed(6)}"/>`
   }).join('\n')
-  return `<svg width="${WIDTH}" height="8" viewBox="0 0 ${WIDTH} 8" xmlns="http://www.w3.org/2000/svg">
-  <clipPath id="bar"><rect width="${WIDTH}" height="8" rx="4"/></clipPath>
-  <g clip-path="url(#bar)">
+  return `<svg width="${SIZE}" height="${SIZE}" viewBox="0 0 ${SIZE} ${SIZE}" xmlns="http://www.w3.org/2000/svg">
+  <g fill="none" stroke-width="20" transform="rotate(-90 ${center} ${center})">
 ${segments}
   </g>
 </svg>

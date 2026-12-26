@@ -8,7 +8,7 @@ I also chip in on open source from time to time, opening issues and sending PRs.
 
 ## Languages
 
-![Language breakdown by code size](assets/languages.svg)
+![Donut chart of language usage by code size](assets/languages.svg)
 
 <details>
 <summary>Language breakdown</summary>
