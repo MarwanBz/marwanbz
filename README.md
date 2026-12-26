@@ -6,22 +6,18 @@ I also chip in on open source from time to time, opening issues and sending PRs.
 
 [Website](https://marwan.bazstudio.dev) · [About me](https://marwan.bazstudio.dev/about) · [Writing](https://marwan.bazstudio.dev/blog) · [Email](mailto:marouane.bazghifan@gmail.com) · [LinkedIn](https://linkedin.com/in/marwanbz) · [CV](https://drive.google.com/file/d/1EDrEKGQdEKTJzoNCJ-BiFzIWMV5UMSz9/view?usp=sharing)
 
-## Stack ⚙️
+## Open source
 
-```ts
-type Stack = {
-  languages: 'TypeScript' | 'JavaScript' | 'HTML5' | 'CSS3' | 'SCSS'
-  web: 'React' | 'Next.js' | 'Tailwind CSS' | 'Shadcn' | 'NextUI'
-  backend: 'Node.js' | 'Express.js' | 'PostgreSQL' | 'Prisma ORM' | 'Supabase'
-  mobile: 'React Native' | 'Expo'
-  learning: 'NestJS' | 'Spanish'
-}
-```
+[rtlwrap](https://github.com/MarwanBz/rtlwrap) makes Arabic, Hebrew, Persian, and Urdu readable in terminal apps like Claude Code and OpenCode.
 
-## Languages 📊
+## Languages
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
-  <img src="assets/languages-light.svg" alt="Most used languages" width="350">
-</picture>
+What I use in my public repos, by file size. Forks don't count.
 
+![Language breakdown by code size](assets/languages.svg)
+
+<!-- language-summary:start -->
+
+TypeScript 56.6% · CSS 20.2% · JavaScript 10.9% · HTML 10.4% · Other 1.9%
+
+<!-- language-summary:end -->

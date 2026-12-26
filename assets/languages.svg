@@ -1,0 +1,10 @@
+<svg width="360" height="8" viewBox="0 0 360 8" xmlns="http://www.w3.org/2000/svg">
+  <clipPath id="bar"><rect width="360" height="8" rx="4"/></clipPath>
+  <g clip-path="url(#bar)">
+    <rect x="0" width="204" height="8" fill="#3178c6"/>
+    <rect x="204" width="72" height="8" fill="#663399"/>
+    <rect x="276" width="40" height="8" fill="#f1e05a"/>
+    <rect x="316" width="37" height="8" fill="#e34c26"/>
+    <rect x="353" width="7" height="8" fill="#8b949e"/>
+  </g>
+</svg>
