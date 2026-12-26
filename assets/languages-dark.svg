@@ -10,40 +10,40 @@
       <text x="37" y="58" class="name">TypeScript</text>
       <text x="325" y="58" class="pct" text-anchor="end">56.6%</text>
       <rect x="25" y="64" width="300" height="6" rx="3" fill="rgba(240,246,252,0.1)"/>
-      <rect x="25" y="64" width="169.67" height="6" rx="3" fill="#3178c6"/>
+      <rect x="25" y="64" width="169.7" height="6" rx="3" fill="#3178c6"/>
       <circle cx="25" cy="82" r="6" fill="#663399"/>
       <text x="37" y="86" class="name">CSS</text>
       <text x="325" y="86" class="pct" text-anchor="end">20.2%</text>
       <rect x="25" y="92" width="300" height="6" rx="3" fill="rgba(240,246,252,0.1)"/>
-      <rect x="25" y="92" width="60.55" height="6" rx="3" fill="#663399"/>
+      <rect x="25" y="92" width="60.5" height="6" rx="3" fill="#663399"/>
       <circle cx="25" cy="110" r="6" fill="#f1e05a"/>
       <text x="37" y="114" class="name">JavaScript</text>
       <text x="325" y="114" class="pct" text-anchor="end">10.9%</text>
       <rect x="25" y="120" width="300" height="6" rx="3" fill="rgba(240,246,252,0.1)"/>
-      <rect x="25" y="120" width="32.80" height="6" rx="3" fill="#f1e05a"/>
+      <rect x="25" y="120" width="32.8" height="6" rx="3" fill="#f1e05a"/>
       <circle cx="25" cy="138" r="6" fill="#e34c26"/>
       <text x="37" y="142" class="name">HTML</text>
       <text x="325" y="142" class="pct" text-anchor="end">10.4%</text>
       <rect x="25" y="148" width="300" height="6" rx="3" fill="rgba(240,246,252,0.1)"/>
-      <rect x="25" y="148" width="31.23" height="6" rx="3" fill="#e34c26"/>
+      <rect x="25" y="148" width="31.2" height="6" rx="3" fill="#e34c26"/>
       <circle cx="25" cy="166" r="6" fill="#41b883"/>
       <text x="37" y="170" class="name">Vue</text>
       <text x="325" y="170" class="pct" text-anchor="end">0.9%</text>
       <rect x="25" y="176" width="300" height="6" rx="3" fill="rgba(240,246,252,0.1)"/>
-      <rect x="25" y="176" width="2.60" height="6" rx="3" fill="#41b883"/>
+      <rect x="25" y="176" width="2.6" height="6" rx="3" fill="#41b883"/>
       <circle cx="25" cy="194" r="6" fill="#dea584"/>
       <text x="37" y="198" class="name">Rust</text>
       <text x="325" y="198" class="pct" text-anchor="end">0.6%</text>
       <rect x="25" y="204" width="300" height="6" rx="3" fill="rgba(240,246,252,0.1)"/>
-      <rect x="25" y="204" width="1.77" height="6" rx="3" fill="#dea584"/>
+      <rect x="25" y="204" width="1.8" height="6" rx="3" fill="#dea584"/>
       <circle cx="25" cy="222" r="6" fill="#89e051"/>
       <text x="37" y="226" class="name">Shell</text>
       <text x="325" y="226" class="pct" text-anchor="end">0.1%</text>
       <rect x="25" y="232" width="300" height="6" rx="3" fill="rgba(240,246,252,0.1)"/>
-      <rect x="25" y="232" width="0.43" height="6" rx="3" fill="#89e051"/>
+      <rect x="25" y="232" width="0.4" height="6" rx="3" fill="#89e051"/>
       <circle cx="25" cy="250" r="6" fill="#b07219"/>
       <text x="37" y="254" class="name">Java</text>
       <text x="325" y="254" class="pct" text-anchor="end">0.1%</text>
       <rect x="25" y="260" width="300" height="6" rx="3" fill="rgba(240,246,252,0.1)"/>
-      <rect x="25" y="260" width="0.33" height="6" rx="3" fill="#b07219"/>
+      <rect x="25" y="260" width="0.3" height="6" rx="3" fill="#b07219"/>
 </svg>
