@@ -18,5 +18,9 @@ type Stack = {
 }
 ```
 
+## Languages 📊
+
+![Top Languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=MarwanBz&layout=compact&langs_count=8)
+
 
 ```
